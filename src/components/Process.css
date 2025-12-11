@@ -1,0 +1,126 @@
+.process-section {
+    position: relative;
+}
+
+.process-overview {
+    padding: 2.6rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+}
+
+.process-overview h4 {
+    font-weight: 700;
+}
+
+.process-overview p {
+    margin-bottom: 0;
+    color: var(--muted-color);
+}
+
+.process-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.process-timeline {
+    background: #fff;
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    box-shadow: var(--shadow-md);
+    padding: 2.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+.process-step {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 1.5rem;
+    align-items: start;
+    padding-bottom: 1.4rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.process-step:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.step-index {
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: rgba(100, 116, 139, 0.4);
+    letter-spacing: 0.1em;
+}
+
+.step-body p {
+    margin-bottom: 0.9rem;
+    color: var(--muted-color);
+}
+
+.step-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.85rem;
+}
+
+.step-header h5 {
+    margin-bottom: 0;
+    font-weight: 700;
+}
+
+.step-deliverable {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.6rem 0.9rem;
+    border-radius: 999px;
+    background: rgba(249, 115, 22, 0.12);
+    color: var(--secondary-color);
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.step-deliverable i {
+    color: var(--secondary-color);
+}
+
+.process-illustration {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.process-illustration img {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 24px 48px rgba(15, 23, 42, 0.18);
+}
+
+@media (max-width: 991.98px) {
+    .process-timeline {
+        margin-top: 1rem;
+    }
+
+    .process-illustration {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .process-step {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .step-index {
+        font-size: 1.3rem;
+    }
+}

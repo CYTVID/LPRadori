@@ -1,0 +1,142 @@
+.contact-section {
+    position: relative;
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.04), rgba(255, 255, 255, 0.9));
+}
+
+.contact-panel {
+    padding: 2.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.contact-panel h4 {
+    font-weight: 700;
+}
+
+.contact-panel p {
+    margin-bottom: 0;
+    color: var(--muted-color);
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.contact-label {
+    display: block;
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted-color);
+    margin-bottom: 0.3rem;
+}
+
+.contact-list a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-list p {
+    margin: 0;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.contact-highlight {
+    display: flex;
+    gap: 1rem;
+    padding: 1.1rem 1.3rem;
+    border-radius: var(--radius-md);
+    background: rgba(56, 189, 248, 0.12);
+    color: var(--primary-color);
+}
+
+.contact-highlight i {
+    font-size: 1.6rem;
+    color: var(--accent-color);
+}
+
+.contact-whatsapp {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.3rem;
+    border-radius: 999px;
+    background: rgba(37, 211, 102, 0.1);
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.contact-whatsapp:hover {
+    transform: translateY(-4px);
+}
+
+.contact-whatsapp i {
+    font-size: 1.6rem;
+    color: #25d366;
+}
+
+.whatsapp-number {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--primary-color);
+}
+
+.contact-form h4 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.contact-form .card-body {
+    padding: 2.5rem;
+}
+
+.contact-form p {
+    color: var(--muted-color);
+}
+
+.form-note {
+    margin-top: 1rem;
+    font-size: 0.82rem;
+    color: var(--muted-color);
+}
+
+.map-responsive {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    position: relative;
+}
+
+.map-responsive iframe {
+    display: block;
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 991.98px) {
+    .contact-panel {
+        padding: 2.2rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .contact-panel,
+    .contact-form .card-body {
+        padding: 2rem;
+    }
+}

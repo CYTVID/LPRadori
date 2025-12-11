@@ -1,0 +1,230 @@
+.about-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.about-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 80%, rgba(56, 189, 248, 0.12), transparent 65%);
+    z-index: -2;
+}
+
+.about-media {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.about-illustration {
+    position: relative;
+    border-radius: var(--radius-lg);
+    padding: 2.8rem 2.6rem;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.78));
+    box-shadow: 0 30px 60px rgba(15, 23, 42, 0.28);
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.about-illustration::before,
+.about-illustration::after {
+    content: '';
+    position: absolute;
+    border-radius: 999px;
+    opacity: 0.4;
+}
+
+.about-illustration::before {
+    width: 340px;
+    height: 340px;
+    top: -120px;
+    right: -80px;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.4), transparent 65%);
+}
+
+.about-illustration::after {
+    width: 260px;
+    height: 260px;
+    bottom: -120px;
+    left: -60px;
+    background: radial-gradient(circle, rgba(249, 115, 22, 0.32), transparent 70%);
+}
+
+.about-car {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    filter: drop-shadow(0 20px 35px rgba(15, 23, 42, 0.55));
+}
+
+.about-logo {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    padding: 0.85rem 1.1rem;
+    border-radius: 16px;
+    background: rgba(15, 23, 42, 0.75);
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    box-shadow: 0 15px 30px rgba(15, 23, 42, 0.45);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-logo img {
+    display: block;
+    width: 120px;
+    height: auto;
+}
+
+.about-badge {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1rem 1.4rem;
+    border-radius: 18px;
+    background: rgba(15, 23, 42, 0.9);
+    color: #f8fafc;
+    box-shadow: 0 18px 35px rgba(15, 23, 42, 0.4);
+}
+
+.about-badge .badge-title {
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+
+.about-badge .badge-text {
+    font-size: 0.85rem;
+    color: rgba(226, 232, 240, 0.7);
+}
+
+.about-mini-card {
+    position: absolute;
+    right: 18px;
+    bottom: 24px;
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    padding: 1.4rem 1.6rem;
+    border-radius: var(--radius-md);
+    background: rgba(248, 250, 252, 0.95);
+    color: var(--primary-color);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.2);
+    max-width: 260px;
+}
+
+.about-mini-card i {
+    font-size: 1.6rem;
+    color: var(--secondary-color);
+}
+
+.about-mini-card h6 {
+    margin-bottom: 0.35rem;
+    font-weight: 700;
+}
+
+.about-mini-card p {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    color: var(--muted-color);
+}
+
+.about-shape {
+    top: -60px;
+    right: -140px;
+}
+
+.about-lead {
+    font-size: 1.1rem;
+    color: var(--muted-color);
+}
+
+.about-text {
+    color: var(--muted-color);
+}
+
+.about-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.about-checklist li {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-weight: 600;
+}
+
+.about-checklist i {
+    color: var(--accent-color);
+    font-size: 1.1rem;
+}
+
+.about-meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.meta-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    letter-spacing: 0.15rem;
+    text-transform: uppercase;
+    color: var(--muted-color);
+}
+
+.about-meta h5 {
+    margin-top: 0.75rem;
+    font-weight: 700;
+}
+
+.about-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+@media (max-width: 991.98px) {
+    .about-media {
+        max-width: 520px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .about-mini-card {
+        position: static;
+        margin-top: 1.25rem;
+        max-width: 100%;
+    }
+
+    .about-badge {
+        position: static;
+        margin-bottom: 1rem;
+    }
+
+    .about-logo {
+        top: 16px;
+        right: 16px;
+        padding: 0.7rem 0.9rem;
+    }
+
+    .about-logo img {
+        width: 100px;
+    }
+}

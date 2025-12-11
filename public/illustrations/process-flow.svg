@@ -1,0 +1,48 @@
+<svg width="560" height="220" viewBox="0 0 560 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="proc1" x1="60" y1="40" x2="160" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="proc2" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F97316"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+    <linearGradient id="proc3" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FACC15"/>
+      <stop offset="1" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="proc4" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="220" rx="32" fill="#F1F5F9"/>
+  <line x1="90" y1="110" x2="470" y2="110" stroke="#CBD5F5" stroke-width="6" stroke-dasharray="10 16"/>
+
+  <g transform="translate(60 40)">
+    <circle cx="70" cy="70" r="60" fill="url(#proc1)"/>
+    <path d="M58 30L90 70L58 110" stroke="#0F172A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="20" y="150" font-family="Montserrat, sans-serif" font-weight="600" font-size="18" fill="#0F172A">Diagnóstico</text>
+  </g>
+
+  <g transform="translate(180 40)">
+    <circle cx="70" cy="70" r="60" fill="url(#proc2)"/>
+    <rect x="44" y="46" width="52" height="48" rx="14" fill="#0F172A"/>
+    <path d="M54 74L66 88L92 56" stroke="#38BDF8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="52" y="150" font-family="Montserrat, sans-serif" font-weight="600" font-size="18" fill="#0F172A">Plan</text>
+  </g>
+
+  <g transform="translate(300 40)">
+    <circle cx="70" cy="70" r="60" fill="url(#proc3)"/>
+    <rect x="48" y="40" width="44" height="60" rx="14" fill="#0F172A"/>
+    <path d="M48 70H92" stroke="#38BDF8" stroke-width="10" stroke-linecap="round"/>
+    <text x="22" y="150" font-family="Montserrat, sans-serif" font-weight="600" font-size="18" fill="#0F172A">Ejecución</text>
+  </g>
+
+  <g transform="translate(420 40)">
+    <circle cx="70" cy="70" r="60" fill="url(#proc4)"/>
+    <path d="M60 92L76 108L106 72" stroke="#0F172A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="18" y="150" font-family="Montserrat, sans-serif" font-weight="600" font-size="18" fill="#0F172A">Entrega</text>
+  </g>
+</svg>

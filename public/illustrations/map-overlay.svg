@@ -1,0 +1,17 @@
+<svg width="200" height="220" viewBox="0 0 200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pinGradient" x1="40" y1="20" x2="160" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="200" height="220" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="24" flood-color="#0F172A" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M100 24C62 24 32 54 32 92C32 150 100 200 100 200C100 200 168 150 168 92C168 54 138 24 100 24Z" fill="url(#pinGradient)"/>
+    <circle cx="100" cy="92" r="32" fill="#F8FAFC"/>
+    <path d="M88 94L98 104L118 80" stroke="#38BDF8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="100" y="210" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="600" font-size="18" fill="#0F172A">Aquí estamos</text>
+</svg>

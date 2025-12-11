@@ -1,0 +1,126 @@
+
+.why-section {
+    position: relative;
+}
+
+.why-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 85% 0%, rgba(15, 23, 42, 0.06), transparent 55%);
+    z-index: -1;
+}
+
+.why-intro {
+    border-radius: var(--radius-lg);
+    padding: 2.5rem;
+    color: var(--primary-color);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.why-intro h3 {
+    font-weight: 700;
+}
+
+.why-intro p {
+    color: var(--muted-color);
+    margin-bottom: 0;
+}
+
+.why-points {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.why-points li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 600;
+}
+
+.why-points i {
+    color: var(--accent-color);
+}
+
+.why-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1.2rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.stat-value {
+    display: block;
+    font-weight: 800;
+    font-size: 1.4rem;
+}
+
+.stat-label {
+    font-size: 0.82rem;
+    color: var(--muted-color);
+}
+
+.reason-card {
+    border-radius: var(--radius-lg);
+    padding: 2.2rem;
+    background: #fff;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    height: 100%;
+}
+
+.reason-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+.reason-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reason-stat .stat-value {
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: var(--secondary-color);
+}
+
+.reason-stat .stat-label {
+    font-size: 0.78rem;
+    color: var(--muted-color);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.reason-stat {
+    text-align: right;
+}
+
+.reason-card h5 {
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.reason-card p {
+    margin-bottom: 0;
+    color: var(--muted-color);
+}
+
+@media (max-width: 575.98px) {
+    .reason-card {
+        padding: 2rem;
+    }
+}
