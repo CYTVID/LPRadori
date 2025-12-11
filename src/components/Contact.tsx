@@ -80,6 +80,7 @@ const Contact = () => {
                                     <span className="whatsapp-number">55 5600 4245</span>
                                 </div>
                             </a>
+                            
                         </div>
                     </div>
                     <div className="col-lg-7">
@@ -108,15 +109,6 @@ const Contact = () => {
                                     <p className="form-note">
                                         Al enviar este formulario autorizas que nos comuniquemos contigo para completar tu diagnóstico y cotización.
                                     </p>
-                                   <video
-                                        src='/mercado.mp4'
-                                        controls
-                                        autoPlay
-                                        muted
-                                        loop
-                                        playsInline
-                                        style={{ width: '100%', borderRadius: '0.5rem' }}
-                                        />
                                 </form>
                             </div>
                         </div>

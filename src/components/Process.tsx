@@ -58,18 +58,28 @@ const Process = () => {
                                     <i className="bi bi-calendar-check me-2"></i>
                                     Agenda flexible
                                 </span>
+                                <video
+                                        src='/mercadotiktok.mp4'
+                                        controls
+                                        autoPlay
+                                        muted
+                                        loop
+                                        playsInline
+                                        style={{ width: '100%', borderRadius: '0.5rem' }}
+                                        />
                             </div>
                         </div>
                     </div>
-                    <div className="col-lg-7">
-                        <div className="process-illustration">
-                            <img src="/illustrations/process-flow.svg" alt="Diagrama del proceso RADORI" />
+                    <div className="col-lg-7 d-flex flex-column h-100">
+                        <div className="process-illustration mb-4">
+                            <img src="/illustrations/process-flow.svg" alt="Diagrama del proceso RADORI" style={{ width: '100%' }} />
                         </div>
-                        <div className="process-timeline h-100">
+                        <div className="process-timeline flex-grow-1">
                             {steps.map((step, index) => (
                                 <div className="process-step" key={step.title}>
                                     <div className="step-index">{`0${index + 1}`}</div>
                                     <div className="step-body">
+                                        <br />
                                         <div className="step-header">
                                             <span className="icon-circle">
                                                 <i className={`bi ${step.icon}`}></i>
@@ -78,9 +88,10 @@ const Process = () => {
                                         </div>
                                         <p>{step.description}</p>
                                         <div className="step-deliverable">
+                                            
                                             <i className="bi bi-star-fill"></i>
                                             <span>{step.deliverable}</span>
-                                        </div>
+                                        </div>                          
                                     </div>
                                 </div>
                             ))}
