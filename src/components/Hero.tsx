@@ -47,7 +47,7 @@ const Hero = () => {
                                 rel="noopener noreferrer"
                             >
                                 <i className="bi bi-whatsapp"></i>
-                                Cotizar Pieza y/o Servicio
+                                Cotizar Repuestos y/o Servicios
                             </a>
                         </div>
                         <div className="hero-highlights">

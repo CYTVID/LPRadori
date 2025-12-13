@@ -8,14 +8,14 @@ const metrics = [
         description: 'Relaciones de largo plazo gracias a diagnósticos claros y entregas impecables.',
     },
     {
-        value: 'Sin esperas',
-        label: 'Diagnóstico ágil',
-        description: 'Detectamos la raíz de la falla desde la primera visita con escáner y pruebas de presión.',
+        value: 'Servicio de calidad',
+        label: 'Capacitación constante',
+        description: 'Sabemos que tu automóvil merece el mejor servicio; por eso nos capacitamos constantemente para brindarte soporte automotriz de primera calidad.',
     },
     {
-        value: 'Cobertura escrita',
-        label: 'Garantía real',
-        description: 'Respaldamos cada servicio con bitácora y garantía por escrito para tu tranquilidad.',
+        value: 'Transparencia total',
+        label: 'Evidencia y avances en cada paso',
+        description: 'Te mostramos qué se hizo, por qué y qué sigue. Sin suposiciones: diagnóstico y servicio con información clara.',
     },
     {
         value: '4.9/5',

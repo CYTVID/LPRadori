@@ -4,29 +4,29 @@ import './Services.css';
 const services = [
     {
         title: 'Sistemas de enfriamiento',
-        description: 'Radiadores impecables, flujo perfecto y temperatura ideal con procesos certificados.',
-        bullets: ['Pruebas de presión y fugas', 'Reparación y fabricación de radiadores', 'Limpieza y flushing especializado'],
+        description: 'Servicio integral del sistema de enfriamiento. Te ayudamos a resolver cualquier problema con el refrigerante/anticongelante de tu auto.',
+        bullets: ['Revisión de mangueras, tapones y fugas', 'Venta, reparación y fabricación de radiadores', 'Diagnóstico y reemplazo de termostato', 'Cambio de anticongelante/refrigerante'],
         image: '/illustrations/service-cooling.svg',
         alt: 'Radiador ilustrado con ventilador y flujo térmico',
     },
     {
         title: 'Mecánica preventiva & correctiva',
         description: 'Mantenimientos inteligentes que extienden la vida de tu motor y evitan fallas mayores.',
-        bullets: ['Afinaciones completas', 'Suspensiones y dirección', 'Calibración de motor'],
+        bullets: ['Afinaciones completas', 'Mantenimiento preventivo para verificaciones', 'Calibración de motor'],
         image: '/illustrations/service-mechanics.svg',
         alt: 'Ilustración de mecánico ajustando componentes',
     },
     {
         title: 'Frenos ABS y estabilidad',
         description: 'Domina cada frenada con calibraciones milimétricas y sensores perfectamente alineados.',
-        bullets: ['Rectificación de discos', 'Sangrado profesional', 'Programación ABS'],
+        bullets: ['Rectificación de discos', 'Cambio o servicio de pastillas de frenos', 'Programación ABS'],
         image: '/illustrations/service-brakes.svg',
         alt: 'Disco de freno ABS con sensor ilustrado',
     },
     {
-        title: 'Diagnóstico eléctrico',
+        title: 'Acumuladores',
         description: 'Detectamos micro fallas y evitamos descargas con herramientas de medición avanzadas.',
-        bullets: ['Venta e instalación de baterías', 'Diagnóstico de alternadores', 'Reparación de arneses'],
+        bullets: ['Venta e instalación de baterías', 'Diagnóstico de acumulador con prueba de carga y estado de salud', 'Reparación de arneses', 'Limpieza y ajuste de bornes y cables'],
         image: '/illustrations/service-electric.svg',
         alt: 'Módulo eléctrico y conectores en estilo flat',
     },
@@ -44,9 +44,9 @@ const Services = () => {
         <section id="servicios" className="py-5 services-section">
             <div className="container">
                 <div className="text-center mb-5">
-                    <span className="section-eyebrow">Expertos multidisciplina</span>
+                    <span className="section-eyebrow">La mejor solución para tu automóvil</span>
                     <h2 className="section-title">Un taller que resuelve de principio a fin</h2>
-                    <p className="section-description">Integramos diagnóstico, ejecución y seguimiento para que tu auto vuelva a darte confianza. Cada servicio incluye un reporte digital y consejos personalizados.</p>
+                    <p className="section-description">Integramos diagnóstico, ejecución y seguimiento para que tu auto vuelva a darte confianza. <br />En Radori nos preocupamos por el funcionamiento adecuado de tu automóvil.</p>
                 </div>
                 <div className="row g-4">
                     {services.map((service) => (

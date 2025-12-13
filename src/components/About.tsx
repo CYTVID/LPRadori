@@ -3,8 +3,8 @@ import './About.css';
 
 const highlights = [
     'Protocolos de calidad basados en OEM',
-    'Reportes digitales con evidencia fotográfica',
-    'Garantía escrita en cada servicio',
+    'Diagnósticos con Scanner',
+    'Calidad y Responsabilidad',
 ];
 
 const About = () => {

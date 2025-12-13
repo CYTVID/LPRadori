@@ -59,13 +59,13 @@ const Process = () => {
                                     Agenda flexible
                                 </span>
                                 <video
-                                        src='/mercadotiktok.mp4'
-                                        controls
+                                        src='/mercadotiktok.mp4' 
+                                        controls  
                                         autoPlay
-                                        muted
                                         loop
+                                        muted
                                         playsInline
-                                        style={{ width: '100%', borderRadius: '0.5rem' }}
+                                        style={{ width: '100%', borderRadius: '1rem' }}
                                         />
                             </div>
                         </div>
